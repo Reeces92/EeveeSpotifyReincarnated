@@ -5,12 +5,12 @@ on:
     inputs:
       ipa_url:
         description: "URL to a decrypted Spotify IPA"
-        default: ""
+        default: "https://filebin.net/kaile6i1zfvm846m/com.spotify.client_v9.2.10_und3fined.ipa"
         required: true
         type: string
       tweak_url:
         description: "URL to a prebuilt EeveeSpotify .deb"
-        default: ""
+        default: "https://github.com/SideloadLabs/EeveeSpotifyReincarnated/releases/download/7.6.0/com.eevee.spotify_7.6.0_iphoneos-arm64.deb"
         required: true
         type: string
       upload_method:
